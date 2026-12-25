@@ -10,6 +10,14 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ### Added
 
 -   Support for the Wireless Autocrafting Monitor.
+-   Support for the Wireless Network Monitor.
+-   NeoForge support.
+
+### Changed
+
+-   Ported to Minecraft 26.1.2.
+-   Switched to [Trinkets Updated](https://modrinth.com/mod/trinkets-updated).
+-   Refined Storage v3.5.0 or higher is now required.
 
 ## [1.0.0] - 2025-03-28
 

@@ -2,7 +2,7 @@
 
 ## About
 
-[Trinkets](https://github.com/emilyploszaj/trinkets) integration for [Refined Storage](https://github.com/refinedmods/refinedstorage2).
+[Trinkets Updated](https://modrinth.com/mod/trinkets-updated) integration for [Refined Storage](https://github.com/refinedmods/refinedstorage2).
 
 ## Links
 
