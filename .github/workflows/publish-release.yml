@@ -13,6 +13,5 @@ jobs:
       project-name: 'Refined Storage - Trinkets Integration'
       mutation-testing: false
       sonarqube: false
---
       curseforge: true
       modrinth: true
